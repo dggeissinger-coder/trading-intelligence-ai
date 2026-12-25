@@ -300,7 +300,8 @@ function setViewMode(mode){
  if(showcaseBtn)showcaseBtn.setAttribute("aria-pressed",String(showcase));
 }
 const initialView=new URLSearchParams(location.search).get("view");
-setViewMode(initialView==="personal"?"personal":"showcase");
+let savedView="showcase";try{savedView=localStorage.getItem("tia-view-mode")||"showcase"}catch(e){}
+setViewMode(initialView==="personal"?"personal":initialView==="showcase"?"showcase":savedView);
 document.getElementById("viewPersonal").addEventListener("click",()=>setViewMode("personal"));
 document.getElementById("viewShowcase").addEventListener("click",()=>setViewMode("showcase"));
 document.getElementById("load").addEventListener("click",loadChart);document.getElementById("refresh").addEventListener("click",()=>window.location.reload());setClock();setInterval(setClock,30000);renderWatchlist();loadStrategyInfo();document.getElementById("addWatch").addEventListener("click",addWatchAsset);document.getElementById("watchSymbol").addEventListener("keydown",e=>{if(e.key==="Enter")addWatchAsset()});loadMarketUniverse();
