@@ -10,10 +10,10 @@
 <div class="grid stats"><div class="card"><div class="label">Priorisierte Positionen</div><div class="value">GOOG · QBTS</div><small>Manuelle Positionsdaten</small></div><div class="card"><div class="label">Watchlist</div><div class="value">10 Assets</div><small>Aktien · Rohstoffe · Krypto</small></div><div class="card"><div class="label">Signalstatus</div><div class="value">Nicht bestätigt</div><small>Keine erfundenen Signale</small></div><div class="card"><div class="label">Datenquelle</div><div class="value">TradingView</div><small>Verzögerung je Börse möglich</small></div></div>
 <section id="positions" class="section">
 <h3>01 / OFFENE POSITIONEN</h3>
-<p class="note">Vollständige Zertifikats- und Risikodaten. ISIN/WKN sind vorbelegt; Produktmerkmale, Kurse und Positionsgröße bitte anhand deiner Abrechnung bzw. des Emittenten eintragen. Kurse werden nicht künstlich live ergänzt.</p>
+<p class="note">Deine Long-Positionen mit Stückzahl, durchschnittlichem Zertifikatseinstieg und den von dir festgelegten Basiswert-Marken in USD. Aktuelle Geld-/Briefkurse und der aktuelle Basiswertkurs bleiben leer, bis verlässliche Live- bzw. Brokerkurse vorliegen. KO-Schwelle und Bezugsverhältnis bitte anhand des Produktblatts ergänzen.</p>
 <div class="grid two">
 <article class="card position-card" data-pos="GOOG">
-  <div class="poshead"><div><div class="ticker">GOOG</div><small>Alphabet Class C · Basiswert</small></div><span class="status">PRIORITÄT 1</span></div>
+  <div class="poshead"><div><div class="ticker">GOOG</div><small>Alphabet Class C · LONG</small></div><span class="status">PRIORITÄT 1</span></div>
   <div class="product-box">
     <div class="product-title">PRODUKTIDENTITÄT</div>
     <div class="fields">
@@ -26,20 +26,20 @@
     </div>
     <div class="product-title">POSITION &amp; KURSE</div>
     <div class="fields">
-      <div class="field"><label>Einstieg Zertifikat (€)</label><input data-k="entry" type="number" step=".0001" placeholder="Kaufkurs"></div>
-      <div class="field"><label>Stückzahl</label><input data-k="qty" type="number" step=".0001" placeholder="Anzahl"></div>
+      <div class="field"><label>Einstieg Zertifikat (€)</label><input data-k="entry" type="number" step=".0001" value="11.03" placeholder="Kaufkurs"></div>
+      <div class="field"><label>Stückzahl</label><input data-k="qty" type="number" step=".0001" value="250" placeholder="Anzahl"></div>
       <div class="field"><label>Aktueller Geldkurs (€)</label><input data-k="bid" type="number" step=".0001" placeholder="Verkaufskurs"></div>
       <div class="field"><label>Aktueller Briefkurs (€)</label><input data-k="ask" type="number" step=".0001" placeholder="Kaufkurs"></div>
-      <div class="field"><label>Basiswertkurs GOOG (USD)</label><input data-k="underlying" type="number" step=".0001" placeholder="Aktueller Kurs"></div>
+      <div class="field"><label>Einstieg Basiswert (USD)</label><input data-k="underlyingEntry" type="number" step=".0001" value="287.90" readonly></div><div class="field"><label>Aktueller Basiswertkurs GOOG (USD)</label><input data-k="underlying" type="number" step=".0001" placeholder="Aktueller Kurs"></div>
       <div class="field"><label>Aktueller Hebel</label><input data-k="leverage" type="number" step=".01" placeholder="Laut Emittent"></div>
       <div class="field"><label>Gebühren gesamt (€)</label><input data-k="fees" type="number" step=".01" placeholder="Optional" value="0"></div>
       <div class="field"><label>Kaufdatum</label><input data-k="date" type="date"></div>
     </div>
     <div class="product-title">RISIKO &amp; HANDELSPLAN</div>
     <div class="fields">
-      <div class="field"><label>Stop-Loss Zertifikat (€)</label><input data-k="stop" type="number" step=".0001" placeholder="Optional"></div>
-      <div class="field"><label>Kursziel 1 Zertifikat (€)</label><input data-k="target1" type="number" step=".0001" placeholder="Optional"></div>
-      <div class="field"><label>Kursziel 2 Zertifikat (€)</label><input data-k="target2" type="number" step=".0001" placeholder="Optional"></div>
+      <div class="field"><label>Stop-Loss Basiswert (USD)</label><input data-k="stop" type="number" step=".0001" value="280.90" placeholder="Optional"></div>
+      <div class="field"><label>Teilziel Basiswert (USD)</label><input data-k="target1" type="number" step=".0001" value="295" placeholder="Optional"></div>
+      <div class="field"><label>Kursziel Basiswert (USD)</label><input data-k="target2" type="number" step=".0001" value="305.50" placeholder="Optional"></div>
       <div class="field"><label>Notiz / Setup</label><input data-k="notes" placeholder="These, Ausstieg, Ereignis ..."></div>
     </div>
     <div class="metrics">
@@ -50,13 +50,13 @@
       <div class="metric"><small>Spread (Brief − Geld)</small><strong data-calc="spread">—</strong></div>
       <div class="metric"><small>Abstand zur KO-Schwelle</small><strong data-calc="distance">—</strong></div>
     </div>
-    <div class="note">P&amp;L wird aus Zertifikatskurs × Stückzahl berechnet (Marktbewertung zum Geldkurs) und ist eine Näherung vor möglichen Ausstiegskosten. KO-Abstand nur bei eingetragenem Basiswertkurs und KO-Wert.</div>
+    <div class="note">Einstand = durchschnittlicher Zertifikatseinstieg × Stückzahl. P&amp;L und Marktwert erscheinen, sobald du den aktuellen Geldkurs ergänzt. Stop, Teilziel, Ziel und Invalidierung beziehen sich auf den Basiswert in USD. KO-Abstand nur bei eingetragenem aktuellem Basiswertkurs und KO-Wert.</div>
     <a class="source-link" href="https://www.hsbc-zertifikate.de/" target="_blank" rel="noopener">HSBC Produktdetails prüfen ↗</a>
   </div>
 </article>
 
 <article class="card position-card" data-pos="QBTS">
-  <div class="poshead"><div><div class="ticker">QBTS</div><small>D-Wave Quantum · Basiswert</small></div><span class="status">PRIORITÄT 1</span></div>
+  <div class="poshead"><div><div class="ticker">QBTS</div><small>D-Wave Quantum · LONG</small></div><span class="status">PRIORITÄT 1</span></div>
   <div class="product-box">
     <div class="product-title">PRODUKTIDENTITÄT</div>
     <div class="fields">
@@ -69,21 +69,21 @@
     </div>
     <div class="product-title">POSITION &amp; KURSE</div>
     <div class="fields">
-      <div class="field"><label>Einstieg Zertifikat (€)</label><input data-k="entry" type="number" step=".0001" placeholder="Kaufkurs"></div>
-      <div class="field"><label>Stückzahl</label><input data-k="qty" type="number" step=".0001" placeholder="Anzahl"></div>
+      <div class="field"><label>Einstieg Zertifikat (€)</label><input data-k="entry" type="number" step=".0001" value="3.83" placeholder="Kaufkurs"></div>
+      <div class="field"><label>Stückzahl</label><input data-k="qty" type="number" step=".0001" value="500" placeholder="Anzahl"></div>
       <div class="field"><label>Aktueller Geldkurs (€)</label><input data-k="bid" type="number" step=".0001" placeholder="Verkaufskurs"></div>
       <div class="field"><label>Aktueller Briefkurs (€)</label><input data-k="ask" type="number" step=".0001" placeholder="Kaufkurs"></div>
-      <div class="field"><label>Basiswertkurs QBTS (USD)</label><input data-k="underlying" type="number" step=".0001" placeholder="Aktueller Kurs"></div>
+      <div class="field"><label>Einstieg Basiswert (USD)</label><input data-k="underlyingEntry" type="number" step=".0001" value="9.98" readonly></div><div class="field"><label>Aktueller Basiswertkurs QBTS (USD)</label><input data-k="underlying" type="number" step=".0001" placeholder="Aktueller Kurs"></div>
       <div class="field"><label>Aktueller Hebel</label><input data-k="leverage" type="number" step=".01" placeholder="Laut Emittent"></div>
       <div class="field"><label>Gebühren gesamt (€)</label><input data-k="fees" type="number" step=".01" placeholder="Optional" value="0"></div>
       <div class="field"><label>Kaufdatum</label><input data-k="date" type="date"></div>
     </div>
     <div class="product-title">RISIKO &amp; HANDELSPLAN</div>
     <div class="fields">
-      <div class="field"><label>Stop-Loss Zertifikat (€)</label><input data-k="stop" type="number" step=".0001" placeholder="Optional"></div>
-      <div class="field"><label>Kursziel 1 Zertifikat (€)</label><input data-k="target1" type="number" step=".0001" placeholder="Optional"></div>
-      <div class="field"><label>Kursziel 2 Zertifikat (€)</label><input data-k="target2" type="number" step=".0001" placeholder="Optional"></div>
-      <div class="field"><label>Notiz / Setup</label><input data-k="notes" placeholder="These, Ausstieg, Ereignis ..."></div>
+      <div class="field"><label>Aktiver Stop-Loss (USD)</label><input data-k="stop" type="number" step=".0001" placeholder="Kein aktiver Stop"></div>
+      <div class="field"><label>Teilziel Basiswert (USD)</label><input data-k="target1" type="number" step=".0001" value="10.60" placeholder="Optional"></div>
+      <div class="field"><label>Kursziel Basiswert (USD)</label><input data-k="target2" type="number" step=".0001" value="11.08" placeholder="Optional"></div>
+      <div class="field"><label>Invalidierung Basiswert (USD)</label><input data-k="invalidation" type="number" step=".0001" value="8.48" readonly></div><div class="field"><label>Notiz / Setup</label><input data-k="notes" value="Kein aktiver Stop-Loss; Invalidierung bei 8,48 USD." placeholder="These, Ausstieg, Ereignis ..."></div>
     </div>
     <div class="metrics">
       <div class="metric"><small>Einstand inkl. Gebühren</small><strong data-calc="invested">—</strong></div>
@@ -93,7 +93,7 @@
       <div class="metric"><small>Spread (Brief − Geld)</small><strong data-calc="spread">—</strong></div>
       <div class="metric"><small>Abstand zur KO-Schwelle</small><strong data-calc="distance">—</strong></div>
     </div>
-    <div class="note">P&amp;L wird aus Zertifikatskurs × Stückzahl berechnet (Marktbewertung zum Geldkurs) und ist eine Näherung vor möglichen Ausstiegskosten. KO-Abstand nur bei eingetragenem Basiswertkurs und KO-Wert.</div>
+    <div class="note">Einstand = durchschnittlicher Zertifikatseinstieg × Stückzahl. P&amp;L und Marktwert erscheinen, sobald du den aktuellen Geldkurs ergänzt. Stop, Teilziel, Ziel und Invalidierung beziehen sich auf den Basiswert in USD. KO-Abstand nur bei eingetragenem aktuellem Basiswertkurs und KO-Wert.</div>
     <a class="source-link" href="https://www.hsbc-zertifikate.de/" target="_blank" rel="noopener">HSBC Produktdetails prüfen ↗</a>
   </div>
 </article>
@@ -117,7 +117,7 @@ document.getElementById("watchRows").innerHTML=assets.map(a=>"<tr><td><b>"+a[0]+
 document.querySelectorAll("[data-pos]").forEach(card=>{
  const key="tia-"+card.dataset.pos;
  let saved={}; try{saved=JSON.parse(localStorage.getItem(key)||"{}")||{}}catch(e){}
- card.querySelectorAll("[data-k]").forEach(el=>{if(saved[el.dataset.k]!==undefined)el.value=saved[el.dataset.k]});
+ card.querySelectorAll("[data-k]").forEach(el=>{if(saved[el.dataset.k]!==undefined && saved[el.dataset.k]!=="" && saved[el.dataset.k]!==null)el.value=saved[el.dataset.k]});
  const get=k=>{const el=card.querySelector('[data-k="'+k+'"]');if(!el||el.value==="")return null;const n=Number(el.value);return Number.isFinite(n)?n:null};
  const show=(k,v)=>{const el=card.querySelector('[data-calc="'+k+'"]');if(el)el.textContent=v};
  const money=v=>new Intl.NumberFormat("de-DE",{style:"currency",currency:"EUR"}).format(v);
