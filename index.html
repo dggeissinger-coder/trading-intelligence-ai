@@ -220,7 +220,6 @@ function loadMarketUniverse(){
  }).catch(()=>{document.getElementById("cryptoSnapshot").textContent="Rangliste nicht ladbar; aktuelle Übersicht bei CoinMarketCap."});
 }
 function loadChart(){addWidget("chart","https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js",{autosize:true,symbol:document.getElementById("sym").value,interval:document.getElementById("interval").value,timezone:"Europe/Berlin",theme:"dark",style:"1",locale:"de_DE",allow_symbol_change:true,withdateranges:true,hide_side_toolbar:false,studies:["STD;RSI","STD;MACD","STD;EMA"]})}
-renderWatchlist();document.getElementById("addWatch").addEventListener("click",addWatchAsset);document.getElementById("watchSymbol").addEventListener("keydown",e=>{if(e.key==="Enter")addWatchAsset()});;
 document.querySelectorAll("[data-pos]").forEach(card=>{
  const key="tia-"+card.dataset.pos;
  let saved={}; try{saved=JSON.parse(localStorage.getItem(key)||"{}")||{}}catch(e){}
