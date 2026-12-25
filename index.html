@@ -116,7 +116,25 @@
 <div class="field"><label>Aktion</label><button id="addWatch" type="button">+ Hinzufügen</button></div>
 </div><div style="max-height:560px;overflow:auto"><table class="watch"><thead><tr><th>Ticker</th><th>Unternehmen / Asset</th><th>Chart</th><th></th></tr></thead><tbody id="watchRows"></tbody></table></div></div></section>
 <section id="scanner" class="section"><h3>04 / TECHNISCHER SCANNER</h3><div class="grid markets"><div class="card signal"><strong>RSI (14)</strong><small>Momentum / Extremzonen</small></div><div class="card signal"><strong>MACD</strong><small>Trendmomentum / Kreuzung</small></div><div class="card signal"><strong>EMA 20 / 50 / 200</strong><small>Trendstruktur / Unterstützung</small></div><div class="card signal"><strong>Volumen</strong><small>Breakout-Bestätigung</small></div></div><p class="note">Kein bestätigtes Signal ohne aktuelle und überprüfbare Kursdaten.</p><div class="card"><div class="fields"><div class="field"><label>Instrument</label><select id="sym"><option>NASDAQ:GOOG</option><option>NYSE:QBTS</option><option>NASDAQ:NVDA</option><option>NASDAQ:PLTR</option><option>NYSE:NVO</option><option>NASDAQ:PYPL</option><option>NASDAQ:MRNA</option><option>BINANCE:BTCUSDT</option><option>FX_IDC:XAGUSD</option><option>TVC:UKOIL</option></select></div><div class="field"><label>Zeiteinheit</label><select id="interval"><option value="60">1 Stunde</option><option value="240">4 Stunden</option><option value="D" selected>Tag</option><option value="W">Woche</option></select></div></div><button id="load">Chart laden</button><div id="chart" class="embed tall" style="margin-top:12px"></div></div></section>
-<section id="news" class="section"><h3>05 / NEWS &amp; RESEARCH</h3><div class="grid two"><a class="card market" href="https://www.google.com/finance/quote/GOOG:NASDAQ" target="_blank"><b>Alphabet / GOOG</b><small>Unternehmensmeldungen ↗</small></a><a class="card market" href="https://www.google.com/finance/quote/QBTS:NYSE" target="_blank"><b>D-Wave / QBTS</b><small>Unternehmensmeldungen ↗</small></a><a class="card market" href="https://www.reuters.com/markets/" target="_blank"><b>Reuters Markets</b><small>Globale Markt-News ↗</small></a><a class="card market" href="https://www.forexfactory.com/calendar" target="_blank"><b>Wirtschaftskalender</b><small>Makrotermine ↗</small></a></div></section>
+<section id="strategy" class="section"><h3>06 / STRATEGIE &amp; REGELWERK</h3>
+<div class="card">
+<div class="grid two">
+ <div><div class="label">Strategie-Version</div><div class="value" id="strategyVersion">Wird geladen …</div><small id="strategyUpdated">Letzte Review: —</small></div>
+ <div><div class="label">Review-Status</div><div class="value" id="strategyStatus">Tägliche Prüfung</div><small>Änderungen werden versioniert dokumentiert.</small></div>
+</div>
+<p class="market-note" id="strategySummary">Die Strategie wird anhand bestätigter Signale und dokumentierter Ergebnisse überprüft. Risikogrenzen bleiben fix.</p>
+<div class="product-title">FESTE RISIKOGRENZEN</div>
+<div class="metrics">
+ <div class="metric"><small>Standardkapital / Trade</small><strong>2.000 €</strong></div>
+ <div class="metric"><small>Max. Verlust / Trade</small><strong>200 €</strong></div>
+ <div class="metric"><small>Max. Tagesrisiko</small><strong>800 €</strong></div>
+ <div class="metric"><small>Max. offene Positionen</small><strong>4</strong></div>
+ <div class="metric"><small>Max. Trades / Tag</small><strong>4</strong></div>
+ <div class="metric"><small>Standard-CRV</small><strong>mind. 3:1</strong></div>
+</div>
+<p class="market-note" id="strategyChangelog">Änderungsprotokoll wird geladen.</p>
+</div></section>
+<section id="news" class="section"><h3>07 / NEWS &amp; RESEARCH</h3><div class="grid two"><a class="card market" href="https://www.google.com/finance/quote/GOOG:NASDAQ" target="_blank"><b>Alphabet / GOOG</b><small>Unternehmensmeldungen ↗</small></a><a class="card market" href="https://www.google.com/finance/quote/QBTS:NYSE" target="_blank"><b>D-Wave / QBTS</b><small>Unternehmensmeldungen ↗</small></a><a class="card market" href="https://www.reuters.com/markets/" target="_blank"><b>Reuters Markets</b><small>Globale Markt-News ↗</small></a><a class="card market" href="https://www.forexfactory.com/calendar" target="_blank"><b>Wirtschaftskalender</b><small>Makrotermine ↗</small></a></div></section>
 <footer class="footer">TRADING INTELLIGENCE AI · Informations- und Analysewerkzeug · Keine Anlageberatung · Keine Orderausführung</footer>
 </main><script>
 const defaultAssets=[
@@ -135,8 +153,8 @@ const defaultAssets=[
 ];
 let assets=defaultAssets.slice();
 try{
- const saved=JSON.parse(localStorage.getItem("tia-watchlist-v2")||"[]");
- if(Array.isArray(saved))saved.forEach(a=>{if(Array.isArray(a)&&a.length===3&&a.every(v=>typeof v==="string")&&!assets.some(x=>x[0]===a[0]||x[2]===a[2]))assets.push(a)});
+ const rawSaved=localStorage.getItem("tia-watchlist-v2");
+ if(rawSaved!==null){const saved=JSON.parse(rawSaved);if(Array.isArray(saved))assets=saved.filter(a=>Array.isArray(a)&&a.length===3&&a.every(v=>typeof v==="string"));}
 }catch(e){}
 function saveWatchlist(){try{localStorage.setItem("tia-watchlist-v2",JSON.stringify(assets))}catch(e){alert("Der lokale Browser-Speicher ist nicht verfügbar.")}}
 function renderWatchlist(){
@@ -183,6 +201,17 @@ function renderUniverseRows(id,items,isCrypto=false){
   const a=document.createElement("a");a.href=item.tv?"https://www.tradingview.com/chart/?symbol="+encodeURIComponent(item.tv):(item.url||"https://coinmarketcap.com/");a.target="_blank";a.rel="noopener";a.textContent=item.tv?"Chart ↗":"Daten ↗";row.append(a);el.append(row);
  });
 }
+
+function loadStrategyInfo(){
+ fetch("./strategy.json?ts="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("strategy json unavailable");return r.json()}).then(s=>{
+  document.getElementById("strategyVersion").textContent=s.version||"—";
+  document.getElementById("strategyUpdated").textContent="Letzte Review: "+(s.updated_at||"—");
+  document.getElementById("strategyStatus").textContent=s.review_status||"Aktuell";
+  document.getElementById("strategySummary").textContent=s.summary||"Strategie wird regelmäßig geprüft.";
+  const log=Array.isArray(s.change_log)?s.change_log.slice(0,4).map(x=>x.date+" – "+x.change).join(" · "):"";
+  document.getElementById("strategyChangelog").textContent=log||"Noch keine dokumentierten Regeländerungen.";
+ }).catch(()=>{document.getElementById("strategyVersion").textContent="Offline";document.getElementById("strategyUpdated").textContent="Regelwerk-Datei nicht erreichbar."});
+}
 function loadMarketUniverse(){
  fetch("./market-universe.json?ts="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("missing market universe");return r.json()}).then(data=>{
   marketUniverse=data;renderUniverseRows("indicesList",data.indices);renderUniverseRows("commoditiesList",data.commodities);renderUniverseRows("cryptoList",data.crypto_top,true);
@@ -218,7 +247,7 @@ document.querySelectorAll("[data-pos]").forEach(card=>{
  calc();
 });
 function setClock(){document.getElementById("clock").textContent=new Intl.DateTimeFormat("de-DE",{dateStyle:"medium",timeStyle:"short"}).format(new Date())}
-document.getElementById("load").addEventListener("click",loadChart);document.getElementById("refresh").addEventListener("click",()=>{setClock();tape();heat();overview();loadChart()});setClock();setInterval(setClock,30000);renderWatchlist();document.getElementById("addWatch").addEventListener("click",addWatchAsset);document.getElementById("watchSymbol").addEventListener("keydown",e=>{if(e.key==="Enter")addWatchAsset()});tape();heat();loadChart();loadMarketUniverse();
+document.getElementById("load").addEventListener("click",loadChart);document.getElementById("refresh").addEventListener("click",()=>{setClock();tape();heat();overview();loadChart()});setClock();setInterval(setClock,30000);renderWatchlist();loadStrategyInfo();document.getElementById("addWatch").addEventListener("click",addWatchAsset);document.getElementById("watchSymbol").addEventListener("keydown",e=>{if(e.key==="Enter")addWatchAsset()});tape();heat();loadChart();loadMarketUniverse();
 
 let deferredInstallPrompt=null;const installButton=document.getElementById("installPwa");
 window.addEventListener("beforeinstallprompt",event=>{event.preventDefault();deferredInstallPrompt=event;installButton.hidden=false});
