@@ -1,16 +1,104 @@
 <!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08111c"><title>TRADING INTELLIGENCE AI</title>
 <style>
-:root{color-scheme:dark;--bg:#08111c;--panel:#101d2b;--line:#22364b;--muted:#91a5ba;--text:#eaf2fa;--green:#32d69b;--amber:#f2c56c}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 18% 0,#123047 0,transparent 35%),var(--bg);color:var(--text);font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}main{max-width:1450px;margin:auto;padding:22px 18px 48px}.top{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:13px;background:linear-gradient(135deg,#32d69b,#398bff);display:grid;place-items:center;color:#06131d;font-weight:900;font-size:19px}.muted,small{color:var(--muted)}h1{font-size:15px;letter-spacing:.13em;margin:0}.sub{font-size:10px;letter-spacing:.2em;color:var(--muted)}button,a{font:inherit}button{background:#173049;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:9px 13px;cursor:pointer}nav{display:flex;gap:7px;overflow:auto;padding:18px 0;border-bottom:1px solid var(--line)}nav a,.tag{color:var(--muted);text-decoration:none;padding:7px 10px;border:1px solid var(--line);border-radius:8px;white-space:nowrap;font-size:12px}.hero{padding:24px 0 12px}.eyebrow{color:var(--green);font-size:10px;font-weight:800;letter-spacing:.2em}.hero h2{font-size:clamp(25px,4vw,36px);margin:7px 0}.grid{display:grid;gap:13px}.stats{grid-template-columns:repeat(4,1fr)}.two{grid-template-columns:repeat(2,minmax(0,1fr))}.card{background:linear-gradient(180deg,#122234,#0d1926);border:1px solid var(--line);border-radius:15px;padding:16px;min-width:0}.label{font-size:10px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}.value{font-size:20px;font-weight:800;margin:6px 0}.section{margin-top:24px;scroll-margin-top:12px}.section h3{font-size:13px;letter-spacing:.1em;margin:0 0 12px}.poshead{display:flex;justify-content:space-between;gap:8px}.ticker{font-size:22px;font-weight:900}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:14px 0}.field label{display:block;color:var(--muted);font-size:10px;margin-bottom:4px}.field input,.field select{width:100%;background:#08131f;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px}.note{font-size:10px;color:var(--muted);line-height:1.55}.embed{height:410px;border-radius:11px;overflow:hidden}.embed.tall{height:520px}.embed iframe{width:100%;height:100%;border:0}.markets{grid-template-columns:repeat(4,minmax(0,1fr))}.market{display:block;text-decoration:none}.market b{display:block}.market small{font-size:10px}.watch{width:100%;border-collapse:collapse}.watch td,.watch th{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);font-size:12px}.watch th{color:var(--muted);font-size:10px}.signal{font-size:12px}.signal strong{display:block}.status{display:inline-block;color:var(--amber);background:#342b18;border:1px solid #62512e;border-radius:99px;padding:4px 8px;font-size:10px}.footer{border-top:1px solid var(--line);margin-top:28px;padding-top:15px;color:var(--muted);font-size:10px}@media(max-width:850px){.stats,.markets{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}}@media(max-width:560px){main{padding:14px 11px 30px}.stats{gap:8px}.card{padding:12px}.value{font-size:16px}.embed{height:350px}.embed.tall{height:420px}.fields{gap:7px}.watch td,.watch th{padding:8px 5px;font-size:10px}}
+:root{color-scheme:dark;--bg:#08111c;--panel:#101d2b;--line:#22364b;--muted:#91a5ba;--text:#eaf2fa;--green:#32d69b;--amber:#f2c56c}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 18% 0,#123047 0,transparent 35%),var(--bg);color:var(--text);font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}main{max-width:1450px;margin:auto;padding:22px 18px 48px}.top{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:13px;background:linear-gradient(135deg,#32d69b,#398bff);display:grid;place-items:center;color:#06131d;font-weight:900;font-size:19px}.muted,small{color:var(--muted)}h1{font-size:15px;letter-spacing:.13em;margin:0}.sub{font-size:10px;letter-spacing:.2em;color:var(--muted)}button,a{font:inherit}button{background:#173049;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:9px 13px;cursor:pointer}nav{display:flex;gap:7px;overflow:auto;padding:18px 0;border-bottom:1px solid var(--line)}nav a,.tag{color:var(--muted);text-decoration:none;padding:7px 10px;border:1px solid var(--line);border-radius:8px;white-space:nowrap;font-size:12px}.hero{padding:24px 0 12px}.eyebrow{color:var(--green);font-size:10px;font-weight:800;letter-spacing:.2em}.hero h2{font-size:clamp(25px,4vw,36px);margin:7px 0}.grid{display:grid;gap:13px}.stats{grid-template-columns:repeat(4,1fr)}.two{grid-template-columns:repeat(2,minmax(0,1fr))}.card{background:linear-gradient(180deg,#122234,#0d1926);border:1px solid var(--line);border-radius:15px;padding:16px;min-width:0}.label{font-size:10px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}.value{font-size:20px;font-weight:800;margin:6px 0}.section{margin-top:24px;scroll-margin-top:12px}.section h3{font-size:13px;letter-spacing:.1em;margin:0 0 12px}.poshead{display:flex;justify-content:space-between;gap:8px}.ticker{font-size:22px;font-weight:900}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:14px 0}.field label{display:block;color:var(--muted);font-size:10px;margin-bottom:4px}.field input,.field select{width:100%;background:#08131f;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px}.note{font-size:10px;color:var(--muted);line-height:1.55}.embed{height:410px;border-radius:11px;overflow:hidden}.embed.tall{height:520px}.embed iframe{width:100%;height:100%;border:0}.markets{grid-template-columns:repeat(4,minmax(0,1fr))}.market{display:block;text-decoration:none}.market b{display:block}.market small{font-size:10px}.watch{width:100%;border-collapse:collapse}.watch td,.watch th{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);font-size:12px}.watch th{color:var(--muted);font-size:10px}.signal{font-size:12px}.signal strong{display:block}.status{display:inline-block;color:var(--amber);background:#342b18;border:1px solid #62512e;border-radius:99px;padding:4px 8px;font-size:10px}.footer{border-top:1px solid var(--line);margin-top:28px;padding-top:15px;color:var(--muted);font-size:10px}.product-box{border:1px solid #2b4560;background:#0a1724;border-radius:10px;padding:12px;margin-top:12px}.product-title{font-size:11px;font-weight:800;letter-spacing:.08em;color:#9eb8d2;margin:5px 0}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:12px 0}.metric{background:#122234;border:1px solid var(--line);border-radius:8px;padding:8px;min-width:0}.metric small{display:block;font-size:9px}.metric strong{font-size:12px;display:block;margin-top:3px;overflow-wrap:anywhere}.source-link{display:inline-block;margin-top:9px;color:#8ab9ff;font-size:11px;text-decoration:none}.position-card input[readonly]{color:#a7bacd;background:#132235}@media(max-width:560px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.product-box{padding:9px}}@media(max-width:850px){.stats,.markets{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}}@media(max-width:560px){main{padding:14px 11px 30px}.stats{gap:8px}.card{padding:12px}.value{font-size:16px}.embed{height:350px}.embed.tall{height:420px}.fields{gap:7px}.watch td,.watch th{padding:8px 5px;font-size:10px}}
 </style></head>
 <body><main>
 <header class="top"><div class="brand"><div class="logo">TI</div><div><h1>TRADING INTELLIGENCE AI</h1><div class="sub">PERSONAL MARKET COMMAND CENTER</div></div></div><div><button id="refresh">↻ Aktualisieren</button> <small id="clock"></small></div></header>
 <nav><a href="#overview">Übersicht</a><a href="#positions">Positionen</a><a href="#markets">Märkte</a><a href="#watchlist">Watchlist</a><a href="#scanner">Scanner</a><a href="#news">News</a></nav>
 <section id="overview" class="hero"><div class="eyebrow">MARKET INTELLIGENCE / TRADING TERMINAL</div><h2>Dein Trading Command Center</h2><div class="muted">GOOG und QBTS im Fokus · Märkte, Charts und technische Analyse</div></section>
 <div class="grid stats"><div class="card"><div class="label">Priorisierte Positionen</div><div class="value">GOOG · QBTS</div><small>Manuelle Positionsdaten</small></div><div class="card"><div class="label">Watchlist</div><div class="value">10 Assets</div><small>Aktien · Rohstoffe · Krypto</small></div><div class="card"><div class="label">Signalstatus</div><div class="value">Nicht bestätigt</div><small>Keine erfundenen Signale</small></div><div class="card"><div class="label">Datenquelle</div><div class="value">TradingView</div><small>Verzögerung je Börse möglich</small></div></div>
-<section id="positions" class="section"><h3>01 / OFFENE POSITIONEN</h3><div class="grid two">
-<article class="card" data-pos="GOOG"><div class="poshead"><div><div class="ticker">GOOG</div><small>Alphabet Class C</small></div><span class="status">PRIORITÄT 1</span></div><div class="fields"><div class="field"><label>Produktart</label><select data-k="type"><option>Aktie</option><option>Knock-out-Zertifikat</option><option>Sonstiges Zertifikat</option></select></div><div class="field"><label>ISIN / WKN</label><input data-k="isin" placeholder="Optional"></div><div class="field"><label>Einstieg (€)</label><input data-k="entry" type="number" step=".0001" placeholder="Eintragen"></div><div class="field"><label>Stückzahl</label><input data-k="qty" type="number" step=".0001" placeholder="Eintragen"></div></div><div class="note">P&L erst mit aktuellem Produktkurs berechnen. Zertifikatskurs ≠ Basiswertkurs.</div></article>
-<article class="card" data-pos="QBTS"><div class="poshead"><div><div class="ticker">QBTS</div><small>D-Wave Quantum</small></div><span class="status">PRIORITÄT 1</span></div><div class="fields"><div class="field"><label>Produktart</label><select data-k="type"><option>Aktie</option><option>Knock-out-Zertifikat</option><option>Sonstiges Zertifikat</option></select></div><div class="field"><label>ISIN / WKN</label><input data-k="isin" placeholder="Optional"></div><div class="field"><label>Einstieg (€)</label><input data-k="entry" type="number" step=".0001" placeholder="Eintragen"></div><div class="field"><label>Stückzahl</label><input data-k="qty" type="number" step=".0001" placeholder="Eintragen"></div></div><div class="note">P&L erst mit aktuellem Produktkurs berechnen. Zertifikatskurs ≠ Basiswertkurs.</div></article></div><p class="note">Positionsdaten werden lokal im Browser gespeichert.</p></section>
+<section id="positions" class="section">
+<h3>01 / OFFENE POSITIONEN</h3>
+<p class="note">Vollständige Zertifikats- und Risikodaten. ISIN/WKN sind vorbelegt; Produktmerkmale, Kurse und Positionsgröße bitte anhand deiner Abrechnung bzw. des Emittenten eintragen. Kurse werden nicht künstlich live ergänzt.</p>
+<div class="grid two">
+<article class="card position-card" data-pos="GOOG">
+  <div class="poshead"><div><div class="ticker">GOOG</div><small>Alphabet Class C · Basiswert</small></div><span class="status">PRIORITÄT 1</span></div>
+  <div class="product-box">
+    <div class="product-title">PRODUKTIDENTITÄT</div>
+    <div class="fields">
+      <div class="field"><label>Produktart</label><select data-k="type"><option value="Zertifikat – Typ prüfen">Zertifikat – Typ prüfen</option><option>Knock-out Long</option><option>Knock-out Short</option><option>Call-Optionsschein</option><option>Put-Optionsschein</option><option>Aktie</option><option>Sonstiges</option></select></div>
+      <div class="field"><label>Emittent</label><input data-k="issuer" value="HSBC"></div>
+      <div class="field"><label>ISIN</label><input data-k="isin" value="DE000HT4XV10" readonly></div>
+      <div class="field"><label>WKN</label><input data-k="wkn" value="HT4XV1" readonly></div>
+      <div class="field"><label>Bezugsverhältnis</label><input data-k="ratio" type="number" step=".0001" placeholder="Laut Produktblatt"></div>
+      <div class="field"><label>Basispreis / KO-Schwelle (USD)</label><input data-k="ko" type="number" step=".0001" placeholder="Laut Emittent"></div>
+    </div>
+    <div class="product-title">POSITION &amp; KURSE</div>
+    <div class="fields">
+      <div class="field"><label>Einstieg Zertifikat (€)</label><input data-k="entry" type="number" step=".0001" placeholder="Kaufkurs"></div>
+      <div class="field"><label>Stückzahl</label><input data-k="qty" type="number" step=".0001" placeholder="Anzahl"></div>
+      <div class="field"><label>Aktueller Geldkurs (€)</label><input data-k="bid" type="number" step=".0001" placeholder="Verkaufskurs"></div>
+      <div class="field"><label>Aktueller Briefkurs (€)</label><input data-k="ask" type="number" step=".0001" placeholder="Kaufkurs"></div>
+      <div class="field"><label>Basiswertkurs GOOG (USD)</label><input data-k="underlying" type="number" step=".0001" placeholder="Aktueller Kurs"></div>
+      <div class="field"><label>Aktueller Hebel</label><input data-k="leverage" type="number" step=".01" placeholder="Laut Emittent"></div>
+      <div class="field"><label>Gebühren gesamt (€)</label><input data-k="fees" type="number" step=".01" placeholder="Optional" value="0"></div>
+      <div class="field"><label>Kaufdatum</label><input data-k="date" type="date"></div>
+    </div>
+    <div class="product-title">RISIKO &amp; HANDELSPLAN</div>
+    <div class="fields">
+      <div class="field"><label>Stop-Loss Zertifikat (€)</label><input data-k="stop" type="number" step=".0001" placeholder="Optional"></div>
+      <div class="field"><label>Kursziel 1 Zertifikat (€)</label><input data-k="target1" type="number" step=".0001" placeholder="Optional"></div>
+      <div class="field"><label>Kursziel 2 Zertifikat (€)</label><input data-k="target2" type="number" step=".0001" placeholder="Optional"></div>
+      <div class="field"><label>Notiz / Setup</label><input data-k="notes" placeholder="These, Ausstieg, Ereignis ..."></div>
+    </div>
+    <div class="metrics">
+      <div class="metric"><small>Einstand inkl. Gebühren</small><strong data-calc="invested">—</strong></div>
+      <div class="metric"><small>Marktwert zum Geldkurs</small><strong data-calc="value">—</strong></div>
+      <div class="metric"><small>Unrealisierter P&amp;L</small><strong data-calc="pnl">—</strong></div>
+      <div class="metric"><small>P&amp;L in %</small><strong data-calc="pnlpct">—</strong></div>
+      <div class="metric"><small>Spread (Brief − Geld)</small><strong data-calc="spread">—</strong></div>
+      <div class="metric"><small>Abstand zur KO-Schwelle</small><strong data-calc="distance">—</strong></div>
+    </div>
+    <div class="note">P&amp;L wird aus Zertifikatskurs × Stückzahl berechnet (Marktbewertung zum Geldkurs) und ist eine Näherung vor möglichen Ausstiegskosten. KO-Abstand nur bei eingetragenem Basiswertkurs und KO-Wert.</div>
+    <a class="source-link" href="https://www.hsbc-zertifikate.de/" target="_blank" rel="noopener">HSBC Produktdetails prüfen ↗</a>
+  </div>
+</article>
+
+<article class="card position-card" data-pos="QBTS">
+  <div class="poshead"><div><div class="ticker">QBTS</div><small>D-Wave Quantum · Basiswert</small></div><span class="status">PRIORITÄT 1</span></div>
+  <div class="product-box">
+    <div class="product-title">PRODUKTIDENTITÄT</div>
+    <div class="fields">
+      <div class="field"><label>Produktart</label><select data-k="type"><option value="Zertifikat – Typ prüfen">Zertifikat – Typ prüfen</option><option>Knock-out Long</option><option>Knock-out Short</option><option>Call-Optionsschein</option><option>Put-Optionsschein</option><option>Aktie</option><option>Sonstiges</option></select></div>
+      <div class="field"><label>Emittent</label><input data-k="issuer" value="HSBC"></div>
+      <div class="field"><label>ISIN</label><input data-k="isin" value="DE000HF32BY0" readonly></div>
+      <div class="field"><label>WKN</label><input data-k="wkn" value="HF32BY" readonly></div>
+      <div class="field"><label>Bezugsverhältnis</label><input data-k="ratio" type="number" step=".0001" placeholder="Laut Produktblatt"></div>
+      <div class="field"><label>Basispreis / KO-Schwelle (USD)</label><input data-k="ko" type="number" step=".0001" placeholder="Laut Emittent"></div>
+    </div>
+    <div class="product-title">POSITION &amp; KURSE</div>
+    <div class="fields">
+      <div class="field"><label>Einstieg Zertifikat (€)</label><input data-k="entry" type="number" step=".0001" placeholder="Kaufkurs"></div>
+      <div class="field"><label>Stückzahl</label><input data-k="qty" type="number" step=".0001" placeholder="Anzahl"></div>
+      <div class="field"><label>Aktueller Geldkurs (€)</label><input data-k="bid" type="number" step=".0001" placeholder="Verkaufskurs"></div>
+      <div class="field"><label>Aktueller Briefkurs (€)</label><input data-k="ask" type="number" step=".0001" placeholder="Kaufkurs"></div>
+      <div class="field"><label>Basiswertkurs QBTS (USD)</label><input data-k="underlying" type="number" step=".0001" placeholder="Aktueller Kurs"></div>
+      <div class="field"><label>Aktueller Hebel</label><input data-k="leverage" type="number" step=".01" placeholder="Laut Emittent"></div>
+      <div class="field"><label>Gebühren gesamt (€)</label><input data-k="fees" type="number" step=".01" placeholder="Optional" value="0"></div>
+      <div class="field"><label>Kaufdatum</label><input data-k="date" type="date"></div>
+    </div>
+    <div class="product-title">RISIKO &amp; HANDELSPLAN</div>
+    <div class="fields">
+      <div class="field"><label>Stop-Loss Zertifikat (€)</label><input data-k="stop" type="number" step=".0001" placeholder="Optional"></div>
+      <div class="field"><label>Kursziel 1 Zertifikat (€)</label><input data-k="target1" type="number" step=".0001" placeholder="Optional"></div>
+      <div class="field"><label>Kursziel 2 Zertifikat (€)</label><input data-k="target2" type="number" step=".0001" placeholder="Optional"></div>
+      <div class="field"><label>Notiz / Setup</label><input data-k="notes" placeholder="These, Ausstieg, Ereignis ..."></div>
+    </div>
+    <div class="metrics">
+      <div class="metric"><small>Einstand inkl. Gebühren</small><strong data-calc="invested">—</strong></div>
+      <div class="metric"><small>Marktwert zum Geldkurs</small><strong data-calc="value">—</strong></div>
+      <div class="metric"><small>Unrealisierter P&amp;L</small><strong data-calc="pnl">—</strong></div>
+      <div class="metric"><small>P&amp;L in %</small><strong data-calc="pnlpct">—</strong></div>
+      <div class="metric"><small>Spread (Brief − Geld)</small><strong data-calc="spread">—</strong></div>
+      <div class="metric"><small>Abstand zur KO-Schwelle</small><strong data-calc="distance">—</strong></div>
+    </div>
+    <div class="note">P&amp;L wird aus Zertifikatskurs × Stückzahl berechnet (Marktbewertung zum Geldkurs) und ist eine Näherung vor möglichen Ausstiegskosten. KO-Abstand nur bei eingetragenem Basiswertkurs und KO-Wert.</div>
+    <a class="source-link" href="https://www.hsbc-zertifikate.de/" target="_blank" rel="noopener">HSBC Produktdetails prüfen ↗</a>
+  </div>
+</article>
+</div>
+</section>
 <section id="markets" class="section"><h3>02 / MARKTÜBERSICHT</h3><div class="card"><div id="tape" class="embed" style="height:100px"></div></div><div class="grid markets" style="margin-top:12px">
 <a class="card market" target="_blank" href="https://www.tradingview.com/chart/?symbol=NASDAQ:NDX"><b>NASDAQ 100</b><small>Chart öffnen ↗</small></a><a class="card market" target="_blank" href="https://www.tradingview.com/chart/?symbol=SP:SPX"><b>S&amp;P 500</b><small>Chart öffnen ↗</small></a><a class="card market" target="_blank" href="https://www.tradingview.com/chart/?symbol=XETR:DAX"><b>DAX</b><small>Chart öffnen ↗</small></a><a class="card market" target="_blank" href="https://www.tradingview.com/chart/?symbol=BINANCE:BTCUSDT"><b>Bitcoin</b><small>Chart öffnen ↗</small></a><a class="card market" target="_blank" href="https://www.tradingview.com/chart/?symbol=BINANCE:ETHUSDT"><b>Ethereum</b><small>Chart öffnen ↗</small></a><a class="card market" target="_blank" href="https://www.tradingview.com/chart/?symbol=FX_IDC:XAGUSD"><b>Silber</b><small>Chart öffnen ↗</small></a><a class="card market" target="_blank" href="https://www.tradingview.com/chart/?symbol=FX_IDC:XAUUSD"><b>Gold</b><small>Chart öffnen ↗</small></a><a class="card market" target="_blank" href="https://www.tradingview.com/chart/?symbol=TVC:UKOIL"><b>Brent Öl</b><small>Chart öffnen ↗</small></a></div>
 <div class="grid two" style="margin-top:13px"><div class="card"><h3>US-AKTIEN HEATMAP</h3><div id="heat" class="embed tall"></div></div><div class="card"><h3>MARKTÜBERSICHT</h3><div id="overviewWidget" class="embed tall"></div></div></div></section>
@@ -26,7 +114,31 @@ function heat(){addWidget("heat","https://s3.tradingview.com/external-embedding/
 function overview(){addWidget("overviewWidget","https://s3.tradingview.com/external-embedding/embed-widget-market-overview.js",{colorTheme:"dark",dateRange:"12M",showChart:true,locale:"de_DE",isTransparent:true,showSymbolLogo:true,width:"100%",height:"100%",tabs:[{title:"Indizes",symbols:[{s:"NASDAQ:NDX",d:"NASDAQ 100"},{s:"SP:SPX",d:"S&P 500"},{s:"XETR:DAX",d:"DAX"}]},{title:"Rohstoffe",symbols:[{s:"FX_IDC:XAGUSD",d:"Silber"},{s:"FX_IDC:XAUUSD",d:"Gold"},{s:"TVC:UKOIL",d:"Brent"}]},{title:"Krypto",symbols:[{s:"BINANCE:BTCUSDT",d:"Bitcoin"},{s:"BINANCE:ETHUSDT",d:"Ethereum"}]}]})}
 function loadChart(){addWidget("chart","https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js",{autosize:true,symbol:document.getElementById("sym").value,interval:document.getElementById("interval").value,timezone:"Europe/Berlin",theme:"dark",style:"1",locale:"de_DE",allow_symbol_change:true,withdateranges:true,hide_side_toolbar:false,studies:["STD;RSI","STD;MACD","STD;EMA"]})}
 document.getElementById("watchRows").innerHTML=assets.map(a=>"<tr><td><b>"+a[0]+"</b></td><td>"+a[1]+"</td><td><a class='tag' target='_blank' href='https://www.tradingview.com/chart/?symbol="+encodeURIComponent(a[2])+"'>Chart ↗</a></td></tr>").join("");
-document.querySelectorAll("[data-pos]").forEach(card=>{const key="tia-"+card.dataset.pos;const saved=JSON.parse(localStorage.getItem(key)||"{}");card.querySelectorAll("[data-k]").forEach(el=>{el.value=saved[el.dataset.k]||el.value;el.addEventListener("change",()=>{const d={};card.querySelectorAll("[data-k]").forEach(x=>d[x.dataset.k]=x.value);localStorage.setItem(key,JSON.stringify(d))})})});
+document.querySelectorAll("[data-pos]").forEach(card=>{
+ const key="tia-"+card.dataset.pos;
+ let saved={}; try{saved=JSON.parse(localStorage.getItem(key)||"{}")||{}}catch(e){}
+ card.querySelectorAll("[data-k]").forEach(el=>{if(saved[el.dataset.k]!==undefined)el.value=saved[el.dataset.k]});
+ const get=k=>{const el=card.querySelector('[data-k="'+k+'"]');if(!el||el.value==="")return null;const n=Number(el.value);return Number.isFinite(n)?n:null};
+ const show=(k,v)=>{const el=card.querySelector('[data-calc="'+k+'"]');if(el)el.textContent=v};
+ const money=v=>new Intl.NumberFormat("de-DE",{style:"currency",currency:"EUR"}).format(v);
+ function calc(){
+  const entry=get("entry"),qty=get("qty"),bid=get("bid"),ask=get("ask"),fees=get("fees")??0,underlying=get("underlying"),ko=get("ko");
+  const invested=entry!==null&&qty!==null?entry*qty+fees:null;
+  const value=bid!==null&&qty!==null?bid*qty:null;
+  const pnl=invested!==null&&value!==null?value-invested:null;
+  show("invested",invested===null?"—":money(invested));
+  show("value",value===null?"—":money(value));
+  show("pnl",pnl===null?"—":money(pnl));
+  show("pnlpct",pnl===null||!invested?"—":new Intl.NumberFormat("de-DE",{style:"percent",maximumFractionDigits:2}).format(pnl/invested));
+  show("spread",bid===null||ask===null?"—":money(ask-bid));
+  const distance=underlying!==null&&ko!==null&&underlying!==0?Math.abs(underlying-ko)/underlying:null;
+  show("distance",distance===null?"—":new Intl.NumberFormat("de-DE",{style:"percent",maximumFractionDigits:2}).format(distance)+(underlying>=ko?" Abstand":""));
+  const pnlEl=card.querySelector('[data-calc="pnl"]');if(pnlEl)pnlEl.style.color=pnl===null?"":pnl>=0?"#32d69b":"#ff667d";
+ }
+ function save(){const d={};card.querySelectorAll("[data-k]").forEach(x=>{d[x.dataset.k]=x.value});localStorage.setItem(key,JSON.stringify(d));calc()}
+ card.querySelectorAll("[data-k]").forEach(el=>el.addEventListener("input",save));
+ calc();
+});
 function setClock(){document.getElementById("clock").textContent=new Intl.DateTimeFormat("de-DE",{dateStyle:"medium",timeStyle:"short"}).format(new Date())}
 document.getElementById("load").addEventListener("click",loadChart);document.getElementById("refresh").addEventListener("click",()=>{setClock();tape();heat();overview();loadChart()});setClock();setInterval(setClock,30000);tape();heat();overview();loadChart();
 </script></body></html>
