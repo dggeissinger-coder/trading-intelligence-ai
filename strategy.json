@@ -1,0 +1,49 @@
+{
+  "version": "1.1.0",
+  "updated_at": "2026-12-26",
+  "review_status": "Tägliche Strategieprüfung aktiviert",
+  "summary": "Die Strategie wird täglich auf Signalqualität, Fehlalarme, Umsetzung und dokumentierte Trade-Ergebnisse geprüft. Qualitative Filter und Priorisierungen dürfen bei belastbarer Evidenz angepasst und protokolliert werden. Harte Risikogrenzen bleiben gesperrt, bis der Nutzer sie ausdrücklich freigibt. Die Krypto-Rangliste dient ausschließlich der Marktübersicht, nicht als Freigabe für Krypto-Trades.",
+  "watchlist_policy": "Keine feste 10-Asset-Grenze; dynamische Homepage-Watchlist und aktive Suche nach neuen liquiden Aktienkandidaten über 5 USD/EUR.",
+  "risk_policy": {
+    "standard_capital_per_trade_eur": 2000,
+    "max_loss_per_trade_eur": 200,
+    "max_daily_risk_eur": 800,
+    "max_open_positions": 4,
+    "max_trades_per_day": 4,
+    "leverage_min": 2,
+    "leverage_max": 3.5,
+    "minimum_reward_risk_ratio": "3:1"
+  },
+  "signal_policy": {
+    "style": "Swing-Trading",
+    "crypto_trading": "excluded",
+    "penny_stocks_below_usd_eur_5": "excluded",
+    "illiquid_assets": "excluded",
+    "binary_macro_events": "no_new_entries_immediately_before",
+    "signal_grade": [
+      "A",
+      "A/B"
+    ],
+    "no_chasing": true
+  },
+  "homepage_sync": {
+    "repository": "dggeissinger-coder/trading-intelligence-ai",
+    "branch": "main",
+    "files": [
+      "index.html",
+      "strategy.json",
+      "market-universe.json"
+    ],
+    "sync_on_confirmed_manual_buy_sell": true
+  },
+  "change_log": [
+    {
+      "date": "2026-12-26",
+      "change": "Marktuniversum auf scrollbare Weltindizes, Rohstoff-Benchmarks und Top-20-Krypto-Market-Cap-Rangliste erweitert."
+    },
+    {
+      "date": "2026-12-26",
+      "change": "Tägliche Strategie-Review und versioniertes Änderungsprotokoll aktiviert; harte Risikogrenzen bleiben geschützt."
+    }
+  ]
+}
