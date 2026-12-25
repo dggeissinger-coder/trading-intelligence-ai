@@ -1,0 +1,305 @@
+{
+  "crypto_snapshot_date": "2026-12-23",
+  "crypto_snapshot_source": "CoinMarketCap historical snapshot 23 Dec 2026",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "region": "USA",
+      "tv": "SP:SPX"
+    },
+    {
+      "name": "NASDAQ 100",
+      "region": "USA",
+      "tv": "NASDAQ:NDX"
+    },
+    {
+      "name": "Dow Jones Industrial Average",
+      "region": "USA",
+      "tv": "DJ:DJI"
+    },
+    {
+      "name": "Russell 2000",
+      "region": "USA",
+      "tv": "TVC:RUT"
+    },
+    {
+      "name": "DAX 40",
+      "region": "Deutschland",
+      "tv": "XETR:DAX"
+    },
+    {
+      "name": "EURO STOXX 50",
+      "region": "Eurozone",
+      "tv": "TVC:SX5E"
+    },
+    {
+      "name": "FTSE 100",
+      "region": "Großbritannien",
+      "tv": "TVC:UKX"
+    },
+    {
+      "name": "CAC 40",
+      "region": "Frankreich",
+      "tv": "EURONEXT:PX1"
+    },
+    {
+      "name": "SMI",
+      "region": "Schweiz",
+      "tv": "SIX:SMI"
+    },
+    {
+      "name": "Nikkei 225",
+      "region": "Japan",
+      "tv": "TVC:NI225"
+    },
+    {
+      "name": "Hang Seng",
+      "region": "Hongkong",
+      "tv": "TVC:HSI"
+    },
+    {
+      "name": "Shanghai Composite",
+      "region": "China",
+      "tv": "SSE:000001"
+    },
+    {
+      "name": "KOSPI",
+      "region": "Südkorea",
+      "tv": "KRX:KOSPI"
+    },
+    {
+      "name": "S&P/ASX 200",
+      "region": "Australien",
+      "tv": "ASX:XJO"
+    },
+    {
+      "name": "NIFTY 50",
+      "region": "Indien",
+      "tv": "NSE:NIFTY"
+    }
+  ],
+  "commodities": [
+    {
+      "name": "Gold",
+      "type": "Edelmetall · Futures",
+      "tv": "COMEX:GC1!"
+    },
+    {
+      "name": "Silver",
+      "type": "Edelmetall · Futures",
+      "tv": "COMEX:SI1!"
+    },
+    {
+      "name": "Copper",
+      "type": "Industriemetall · Futures",
+      "tv": "COMEX:HG1!"
+    },
+    {
+      "name": "Brent Crude Oil",
+      "type": "Energie · Futures",
+      "tv": "ICEEUR:BRN1!"
+    },
+    {
+      "name": "WTI Crude Oil",
+      "type": "Energie · Futures",
+      "tv": "NYMEX:CL1!"
+    },
+    {
+      "name": "Natural Gas",
+      "type": "Energie · Futures",
+      "tv": "NYMEX:NG1!"
+    },
+    {
+      "name": "Platinum",
+      "type": "Edelmetall · Futures",
+      "tv": "NYMEX:PL1!"
+    },
+    {
+      "name": "Palladium",
+      "type": "Edelmetall · Futures",
+      "tv": "NYMEX:PA1!"
+    },
+    {
+      "name": "Corn",
+      "type": "Agrarrohstoff · Futures",
+      "tv": "CBOT:ZC1!"
+    },
+    {
+      "name": "Wheat",
+      "type": "Agrarrohstoff · Futures",
+      "tv": "CBOT:ZW1!"
+    },
+    {
+      "name": "Soybeans",
+      "type": "Agrarrohstoff · Futures",
+      "tv": "CBOT:ZS1!"
+    },
+    {
+      "name": "Coffee",
+      "type": "Agrarrohstoff · Futures",
+      "tv": "ICEUS:KC1!"
+    },
+    {
+      "name": "Cocoa",
+      "type": "Agrarrohstoff · Futures",
+      "tv": "ICEUS:CC1!"
+    },
+    {
+      "name": "Sugar",
+      "type": "Agrarrohstoff · Futures",
+      "tv": "ICEUS:SB1!"
+    },
+    {
+      "name": "Cotton",
+      "type": "Agrarrohstoff · Futures",
+      "tv": "ICEUS:CT1!"
+    },
+    {
+      "name": "Orange Juice",
+      "type": "Agrarrohstoff · Futures",
+      "tv": "ICEUS:OJ1!"
+    }
+  ],
+  "crypto_top": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "market_cap_b": 946.05,
+      "tv": "BINANCE:BTCUSDT"
+    },
+    {
+      "rank": 2,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "market_cap_b": 186.44,
+      "tv": "BINANCE:ETHUSDT"
+    },
+    {
+      "rank": 3,
+      "name": "Tether USDt",
+      "symbol": "USDT",
+      "market_cap_b": 169.73,
+      "tv": "KRAKEN:USDTUSD"
+    },
+    {
+      "rank": 4,
+      "name": "USDC",
+      "symbol": "USDC",
+      "market_cap_b": 68.72,
+      "tv": "COINBASE:USDCUSD"
+    },
+    {
+      "rank": 5,
+      "name": "BNB",
+      "symbol": "BNB",
+      "market_cap_b": 59.64,
+      "tv": "BINANCE:BNBUSDT"
+    },
+    {
+      "rank": 6,
+      "name": "XRP",
+      "symbol": "XRP",
+      "market_cap_b": 49.38,
+      "tv": "BINANCE:XRPUSDT"
+    },
+    {
+      "rank": 7,
+      "name": "Solana",
+      "symbol": "SOL",
+      "market_cap_b": 35.28,
+      "tv": "BINANCE:SOLUSDT"
+    },
+    {
+      "rank": 8,
+      "name": "TRON",
+      "symbol": "TRX",
+      "market_cap_b": 27.02,
+      "tv": "BINANCE:TRXUSDT"
+    },
+    {
+      "rank": 9,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "market_cap_b": 17.04,
+      "tv": "BYBIT:HYPEUSDT"
+    },
+    {
+      "rank": 10,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "market_cap_b": 12.13,
+      "tv": "BINANCE:ZECUSDT"
+    },
+    {
+      "rank": 11,
+      "name": "UNUS SED LEO",
+      "symbol": "LEO",
+      "market_cap_b": 8.17,
+      "tv": "BITFINEX:LEOUSD"
+    },
+    {
+      "rank": 12,
+      "name": "Dogecoin",
+      "symbol": "DOGE",
+      "market_cap_b": 7.82,
+      "tv": "BINANCE:DOGEUSDT"
+    },
+    {
+      "rank": 13,
+      "name": "Monero",
+      "symbol": "XMR",
+      "market_cap_b": 7.14,
+      "tv": "KRAKEN:XMRUSD"
+    },
+    {
+      "rank": 14,
+      "name": "Chainlink",
+      "symbol": "LINK",
+      "market_cap_b": 6,
+      "tv": "BINANCE:LINKUSDT"
+    },
+    {
+      "rank": 15,
+      "name": "Ethena USDe",
+      "symbol": "USDe",
+      "market_cap_b": 5.35,
+      "tv": ""
+    },
+    {
+      "rank": 16,
+      "name": "Cardano",
+      "symbol": "ADA",
+      "market_cap_b": 4.69,
+      "tv": "BINANCE:ADAUSDT"
+    },
+    {
+      "rank": 17,
+      "name": "Dai",
+      "symbol": "DAI",
+      "market_cap_b": 4.23,
+      "tv": "COINBASE:DAIUSD"
+    },
+    {
+      "rank": 18,
+      "name": "Stellar",
+      "symbol": "XLM",
+      "market_cap_b": 4.12,
+      "tv": "BINANCE:XLMUSDT"
+    },
+    {
+      "rank": 19,
+      "name": "Bitcoin Cash",
+      "symbol": "BCH",
+      "market_cap_b": 3.68,
+      "tv": "BINANCE:BCHUSDT"
+    },
+    {
+      "rank": 20,
+      "name": "Litecoin",
+      "symbol": "LTC",
+      "market_cap_b": 3.3,
+      "tv": "BINANCE:LTCUSDT"
+    }
+  ]
+}
