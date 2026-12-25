@@ -3,7 +3,15 @@
 <style>
 :root{color-scheme:dark;--bg:#08111c;--panel:#101d2b;--line:#22364b;--muted:#91a5ba;--text:#eaf2fa;--green:#32d69b;--amber:#f2c56c}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 18% 0,#123047 0,transparent 35%),var(--bg);color:var(--text);font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}main{max-width:1450px;margin:auto;padding:22px 18px 48px}.top{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:13px;background:linear-gradient(135deg,#32d69b,#398bff);display:block;object-fit:cover}.muted,small{color:var(--muted)}h1{font-size:15px;letter-spacing:.13em;margin:0}.sub{font-size:10px;letter-spacing:.2em;color:var(--muted)}button,a{font:inherit}button{background:#173049;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:9px 13px;cursor:pointer}nav{display:flex;gap:7px;overflow:auto;padding:18px 0;border-bottom:1px solid var(--line)}nav a,.tag{color:var(--muted);text-decoration:none;padding:7px 10px;border:1px solid var(--line);border-radius:8px;white-space:nowrap;font-size:12px}.hero{padding:24px 0 12px}.eyebrow{color:var(--green);font-size:10px;font-weight:800;letter-spacing:.2em}.hero h2{font-size:clamp(25px,4vw,36px);margin:7px 0}.grid{display:grid;gap:13px}.stats{grid-template-columns:repeat(4,1fr)}.two{grid-template-columns:repeat(2,minmax(0,1fr))}.card{background:linear-gradient(180deg,#122234,#0d1926);border:1px solid var(--line);border-radius:15px;padding:16px;min-width:0}.label{font-size:10px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}.value{font-size:20px;font-weight:800;margin:6px 0}.section{margin-top:24px;scroll-margin-top:12px}.section h3{font-size:13px;letter-spacing:.1em;margin:0 0 12px}.poshead{display:flex;justify-content:space-between;gap:8px}.ticker{font-size:22px;font-weight:900}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:14px 0}.field label{display:block;color:var(--muted);font-size:10px;margin-bottom:4px}.field input,.field select{width:100%;background:#08131f;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px}.note{font-size:10px;color:var(--muted);line-height:1.55}.embed{height:410px;border-radius:11px;overflow:hidden}.embed.tall{height:520px}.market-embed{height:760px}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.universe-list{max-height:430px;overflow-y:auto;overscroll-behavior:contain;border:1px solid var(--line);border-radius:9px;padding:4px 10px}.universe-row{display:grid;grid-template-columns:32px minmax(0,1fr) auto;align-items:center;gap:8px;padding:9px 0;border-bottom:1px solid #1c3042}.universe-row:last-child{border-bottom:0}.universe-rank{color:var(--muted);font-size:11px}.universe-row b{display:block;font-size:12px}.universe-row small{font-size:10px}.universe-row a{font-size:10px;color:#8ab9ff;text-decoration:none;white-space:nowrap}.market-note{font-size:10px;color:var(--muted);line-height:1.55;margin:9px 0}.embed iframe{width:100%;height:100%;border:0}.markets{grid-template-columns:repeat(4,minmax(0,1fr))}.market{display:block;text-decoration:none}.market b{display:block}.market small{font-size:10px}.watch{width:100%;border-collapse:collapse}.watch td,.watch th{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);font-size:12px}.watch th{color:var(--muted);font-size:10px}.signal{font-size:12px}.signal strong{display:block}.status{display:inline-block;color:var(--amber);background:#342b18;border:1px solid #62512e;border-radius:99px;padding:4px 8px;font-size:10px}.footer{border-top:1px solid var(--line);margin-top:28px;padding-top:15px;color:var(--muted);font-size:10px}.product-box{border:1px solid #2b4560;background:#0a1724;border-radius:10px;padding:12px;margin-top:12px}.product-title{font-size:11px;font-weight:800;letter-spacing:.08em;color:#9eb8d2;margin:5px 0}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:12px 0}.metric{background:#122234;border:1px solid var(--line);border-radius:8px;padding:8px;min-width:0}.metric small{display:block;font-size:9px}.metric strong{font-size:12px;display:block;margin-top:3px;overflow-wrap:anywhere}.source-link{display:inline-block;margin-top:9px;color:#8ab9ff;font-size:11px;text-decoration:none}.position-card input[readonly]{color:#a7bacd;background:#132235}@media(max-width:560px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.product-box{padding:9px}}@media(max-width:850px){.stats,.markets{grid-template-columns:repeat(2,minmax(0,1fr))}.two,.three{grid-template-columns:1fr}}@media(max-width:560px){main{padding:14px 11px 30px}.stats{gap:8px}.card{padding:12px}.value{font-size:16px}.embed{height:350px}.embed.tall{height:420px}.fields{gap:7px}.watch td,.watch th{padding:8px 5px;font-size:10px}}
 
-/* Simplified dashboard layout */
+/* Privacy and presentation modes */
+.top-actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.showcase-notice{display:none;margin-top:12px;padding:12px 14px;border:1px solid #2b4560;border-radius:10px;background:#0d1b29;color:#a9bfd2;font-size:12px}
+body.showcase-mode #positions,body.showcase-mode #watchlist,body.showcase-mode #strategy{display:none!important}
+body.showcase-mode #showcaseNotice{display:block}
+body.showcase-mode #viewShowcase{border-color:#32d69b;color:#32d69b}
+body.personal-mode #viewPersonal{border-color:#32d69b;color:#32d69b}
+.top-actions button{font-size:11px;padding:8px 10px}
+\n/* Simplified dashboard layout */
 main{max-width:1120px;padding:18px 16px 38px}
 nav{padding:12px 0 15px;gap:8px}nav a{background:#0d1a27}
 .hero{padding:20px 0 12px}.hero h2{font-size:clamp(25px,3vw,32px);margin:4px 0}
@@ -50,42 +58,42 @@ details>summary{list-style:none;cursor:pointer}details>summary::-webkit-details-
 }
 </style></head>
 <body><main>
-<header class="top"><div class="brand"><img class="logo" src="./icons/icon.svg" alt="Trading Intelligence AI"><div><h1>TRADING INTELLIGENCE AI</h1><div class="sub">PERSONAL MARKET COMMAND CENTER</div></div></div><div><button id="installPwa" hidden>App installieren</button> <button id="refresh">↻ Aktualisieren</button> <small id="clock"></small></div></header>
+<header class="top"><div class="brand"><img class="logo" src="./icons/icon.svg" alt="Trading Intelligence AI"><div><h1>TRADING INTELLIGENCE AI</h1><div class="sub">PERSONAL MARKET COMMAND CENTER</div></div></div><div class="top-actions"><button id="viewPersonal" type="button">Meine Ansicht</button><button id="viewShowcase" type="button">Vorführmodus</button><button id="installPwa" hidden>App installieren</button><button id="refresh">↻ Aktualisieren</button><small id="clock"></small></div></header>
 <nav><a href="#positions">Positionen</a><a href="#markets">Märkte</a><a href="#watchlist">Watchlist</a><a href="#tools">Weitere Funktionen</a></nav>
-<section id="overview" class="hero"><div class="eyebrow">TRADING ÜBERSICHT</div><h2>Dein Überblick</h2><div class="muted">Offene Positionen zuerst. Weitere Informationen nur bei Bedarf.</div></section>
+<section id="overview" class="hero"><div class="eyebrow">TRADING ÜBERSICHT</div><h2>Dein Überblick</h2><div class="muted">Offene Positionen zuerst. Weitere Informationen nur bei Bedarf.</div><div id="showcaseNotice" class="showcase-notice">Vorführansicht: Persönliche Positionen und deine Watchlist sind ausgeblendet.</div></section>
 <div class="grid stats compact-stats"><div class="card"><div class="label">Offene Positionen</div><div class="value">2</div><small>GOOG · QBTS</small></div><div class="card"><div class="label">Watchlist</div><div class="value" id="watchCount">32 Werte</div><small>Eigene Werte hinzufügen oder entfernen</small></div></div>
 <section id="positions" class="section">
 <h3>01 / OFFENE POSITIONEN</h3>
 <p class="note">Die wichtigsten Eckdaten sind direkt sichtbar. Produktdetails und zusätzliche Kursfelder sind bei jeder Position eingeklappt.</p>
 <div class="grid two">
 <article class="card position-card" data-pos="GOOG">
-  <div class="poshead"><div><div class="ticker">GOOG</div><small>Alphabet Class C · LONG</small></div><span class="status">AKTIV</span></div><div class="position-glance"><div><small>Stückzahl</small><strong data-glance="qty">250 Stück</strong></div><div><small>Einstieg Zertifikat</small><strong data-glance="entry">11,03 €</strong></div><div><small>Basiswert-Einstieg</small><strong data-glance="underlyingEntry">287,90 USD</strong></div><div><small>Stop-Loss</small><strong data-glance="stop">280,90 USD</strong></div><div><small>Teilziel</small><strong data-glance="target1">295,00 USD</strong></div><div><small>Kursziel</small><strong data-glance="target2">305,50 USD</strong></div></div>
+  <div class="poshead"><div><div class="ticker">GOOG</div><small>Alphabet Class C · LONG</small></div><span class="status">AKTIV</span></div><div class="position-glance"><div><small>Stückzahl</small><strong data-glance="qty">—</strong></div><div><small>Einstieg Zertifikat</small><strong data-glance="entry">—</strong></div><div><small>Basiswert-Einstieg</small><strong data-glance="underlyingEntry">—</strong></div><div><small>Stop-Loss</small><strong data-glance="stop">—</strong></div><div><small>Teilziel</small><strong data-glance="target1">—</strong></div><div><small>Kursziel</small><strong data-glance="target2">—</strong></div></div>
   <details class="position-details"><summary><span><b>Position bearbeiten</b><small>Produktdaten, aktuelle Kurse und weitere Kennzahlen</small></span></summary><div class="product-box">
     <div class="product-title">PRODUKTIDENTITÄT</div>
     <div class="fields">
       <div class="field"><label>Produktart</label><select data-k="type"><option value="Zertifikat – Typ prüfen">Zertifikat – Typ prüfen</option><option>Knock-out Long</option><option>Knock-out Short</option><option>Call-Optionsschein</option><option>Put-Optionsschein</option><option>Aktie</option><option>Sonstiges</option></select></div>
-      <div class="field"><label>Emittent</label><input data-k="issuer" value="HSBC"></div>
-      <div class="field"><label>ISIN</label><input data-k="isin" value="DE000HT4XV10" readonly></div>
-      <div class="field"><label>WKN</label><input data-k="wkn" value="HT4XV1" readonly></div>
+      <div class="field"><label>Emittent</label><input data-k="issuer" value=""></div>
+      <div class="field"><label>ISIN</label><input data-k="isin" value="" readonly></div>
+      <div class="field"><label>WKN</label><input data-k="wkn" value="" readonly></div>
       <div class="field"><label>Bezugsverhältnis</label><input data-k="ratio" type="number" step=".0001" placeholder="Laut Produktblatt"></div>
       <div class="field"><label>Basispreis / KO-Schwelle (USD)</label><input data-k="ko" type="number" step=".0001" placeholder="Laut Emittent"></div>
     </div>
     <div class="product-title">POSITION &amp; KURSE</div>
     <div class="fields">
-      <div class="field"><label>Einstieg Zertifikat (€)</label><input data-k="entry" type="number" step=".0001" value="11.03" placeholder="Kaufkurs"></div>
+      <div class="field"><label>Einstieg Zertifikat (€)</label><input data-k="entry" type="number" step=".0001" value="" placeholder="Kaufkurs"></div>
       <div class="field"><label>Stückzahl</label><input data-k="qty" type="number" step=".0001" value="250" placeholder="Anzahl"></div>
       <div class="field"><label>Aktueller Geldkurs (€)</label><input data-k="bid" type="number" step=".0001" placeholder="Verkaufskurs"></div>
       <div class="field"><label>Aktueller Briefkurs (€)</label><input data-k="ask" type="number" step=".0001" placeholder="Kaufkurs"></div>
-      <div class="field"><label>Einstieg Basiswert (USD)</label><input data-k="underlyingEntry" type="number" step=".0001" value="287.90" readonly></div><div class="field"><label>Aktueller Basiswertkurs GOOG (USD)</label><input data-k="underlying" type="number" step=".0001" placeholder="Aktueller Kurs"></div>
+      <div class="field"><label>Einstieg Basiswert (USD)</label><input data-k="underlyingEntry" type="number" step=".0001" value="" readonly></div><div class="field"><label>Aktueller Basiswertkurs GOOG (USD)</label><input data-k="underlying" type="number" step=".0001" placeholder="Aktueller Kurs"></div>
       <div class="field"><label>Aktueller Hebel</label><input data-k="leverage" type="number" step=".01" placeholder="Laut Emittent"></div>
       <div class="field"><label>Gebühren gesamt (€)</label><input data-k="fees" type="number" step=".01" placeholder="Optional" value="0"></div>
       <div class="field"><label>Kaufdatum</label><input data-k="date" type="date"></div>
     </div>
     <div class="product-title">RISIKO &amp; HANDELSPLAN</div>
     <div class="fields">
-      <div class="field"><label>Stop-Loss Basiswert (USD)</label><input data-k="stop" type="number" step=".0001" value="280.90" placeholder="Optional"></div>
-      <div class="field"><label>Teilziel Basiswert (USD)</label><input data-k="target1" type="number" step=".0001" value="295" placeholder="Optional"></div>
-      <div class="field"><label>Kursziel Basiswert (USD)</label><input data-k="target2" type="number" step=".0001" value="305.50" placeholder="Optional"></div>
+      <div class="field"><label>Stop-Loss Basiswert (USD)</label><input data-k="stop" type="number" step=".0001" value="" placeholder="Optional"></div>
+      <div class="field"><label>Teilziel Basiswert (USD)</label><input data-k="target1" type="number" step=".0001" value="" placeholder="Optional"></div>
+      <div class="field"><label>Kursziel Basiswert (USD)</label><input data-k="target2" type="number" step=".0001" value="" placeholder="Optional"></div>
       <div class="field"><label>Notiz / Setup</label><input data-k="notes" placeholder="These, Ausstieg, Ereignis ..."></div>
     </div>
     <div class="metrics">
@@ -102,24 +110,24 @@ details>summary{list-style:none;cursor:pointer}details>summary::-webkit-details-
 </details></article>
 
 <article class="card position-card" data-pos="QBTS">
-  <div class="poshead"><div><div class="ticker">QBTS</div><small>D-Wave Quantum · LONG</small></div><span class="status">AKTIV</span></div><div class="position-glance"><div><small>Stückzahl</small><strong data-glance="qty">500 Stück</strong></div><div><small>Einstieg Zertifikat</small><strong data-glance="entry">3,83 €</strong></div><div><small>Basiswert-Einstieg</small><strong data-glance="underlyingEntry">9,98 USD</strong></div><div><small>Stop-Loss</small><strong data-glance="stop">Kein aktiver Stop</strong></div><div><small>Teilziel</small><strong data-glance="target1">10,60 USD</strong></div><div><small>Kursziel</small><strong data-glance="target2">11,08 USD</strong></div><div><small>Invalidierung</small><strong data-glance="invalidation">8,48 USD</strong></div></div>
+  <div class="poshead"><div><div class="ticker">QBTS</div><small>D-Wave Quantum · LONG</small></div><span class="status">AKTIV</span></div><div class="position-glance"><div><small>Stückzahl</small><strong data-glance="qty">—</strong></div><div><small>Einstieg Zertifikat</small><strong data-glance="entry">—</strong></div><div><small>Basiswert-Einstieg</small><strong data-glance="underlyingEntry">—</strong></div><div><small>Stop-Loss</small><strong data-glance="stop">—</strong></div><div><small>Teilziel</small><strong data-glance="target1">—</strong></div><div><small>Kursziel</small><strong data-glance="target2">—</strong></div><div><small>Invalidierung</small><strong data-glance="invalidation">—</strong></div></div>
   <details class="position-details"><summary><span><b>Position bearbeiten</b><small>Produktdaten, aktuelle Kurse und weitere Kennzahlen</small></span></summary><div class="product-box">
     <div class="product-title">PRODUKTIDENTITÄT</div>
     <div class="fields">
       <div class="field"><label>Produktart</label><select data-k="type"><option value="Zertifikat – Typ prüfen">Zertifikat – Typ prüfen</option><option>Knock-out Long</option><option>Knock-out Short</option><option>Call-Optionsschein</option><option>Put-Optionsschein</option><option>Aktie</option><option>Sonstiges</option></select></div>
-      <div class="field"><label>Emittent</label><input data-k="issuer" value="HSBC"></div>
-      <div class="field"><label>ISIN</label><input data-k="isin" value="DE000HF32BY0" readonly></div>
-      <div class="field"><label>WKN</label><input data-k="wkn" value="HF32BY" readonly></div>
+      <div class="field"><label>Emittent</label><input data-k="issuer" value=""></div>
+      <div class="field"><label>ISIN</label><input data-k="isin" value="" readonly></div>
+      <div class="field"><label>WKN</label><input data-k="wkn" value="" readonly></div>
       <div class="field"><label>Bezugsverhältnis</label><input data-k="ratio" type="number" step=".0001" placeholder="Laut Produktblatt"></div>
       <div class="field"><label>Basispreis / KO-Schwelle (USD)</label><input data-k="ko" type="number" step=".0001" placeholder="Laut Emittent"></div>
     </div>
     <div class="product-title">POSITION &amp; KURSE</div>
     <div class="fields">
-      <div class="field"><label>Einstieg Zertifikat (€)</label><input data-k="entry" type="number" step=".0001" value="3.83" placeholder="Kaufkurs"></div>
+      <div class="field"><label>Einstieg Zertifikat (€)</label><input data-k="entry" type="number" step=".0001" value="" placeholder="Kaufkurs"></div>
       <div class="field"><label>Stückzahl</label><input data-k="qty" type="number" step=".0001" value="500" placeholder="Anzahl"></div>
       <div class="field"><label>Aktueller Geldkurs (€)</label><input data-k="bid" type="number" step=".0001" placeholder="Verkaufskurs"></div>
       <div class="field"><label>Aktueller Briefkurs (€)</label><input data-k="ask" type="number" step=".0001" placeholder="Kaufkurs"></div>
-      <div class="field"><label>Einstieg Basiswert (USD)</label><input data-k="underlyingEntry" type="number" step=".0001" value="9.98" readonly></div><div class="field"><label>Aktueller Basiswertkurs QBTS (USD)</label><input data-k="underlying" type="number" step=".0001" placeholder="Aktueller Kurs"></div>
+      <div class="field"><label>Einstieg Basiswert (USD)</label><input data-k="underlyingEntry" type="number" step=".0001" value="" readonly></div><div class="field"><label>Aktueller Basiswertkurs QBTS (USD)</label><input data-k="underlying" type="number" step=".0001" placeholder="Aktueller Kurs"></div>
       <div class="field"><label>Aktueller Hebel</label><input data-k="leverage" type="number" step=".01" placeholder="Laut Emittent"></div>
       <div class="field"><label>Gebühren gesamt (€)</label><input data-k="fees" type="number" step=".01" placeholder="Optional" value="0"></div>
       <div class="field"><label>Kaufdatum</label><input data-k="date" type="date"></div>
@@ -127,9 +135,9 @@ details>summary{list-style:none;cursor:pointer}details>summary::-webkit-details-
     <div class="product-title">RISIKO &amp; HANDELSPLAN</div>
     <div class="fields">
       <div class="field"><label>Aktiver Stop-Loss (USD)</label><input data-k="stop" type="number" step=".0001" placeholder="Kein aktiver Stop"></div>
-      <div class="field"><label>Teilziel Basiswert (USD)</label><input data-k="target1" type="number" step=".0001" value="10.60" placeholder="Optional"></div>
-      <div class="field"><label>Kursziel Basiswert (USD)</label><input data-k="target2" type="number" step=".0001" value="11.08" placeholder="Optional"></div>
-      <div class="field"><label>Invalidierung Basiswert (USD)</label><input data-k="invalidation" type="number" step=".0001" value="8.48" readonly></div><div class="field"><label>Notiz / Setup</label><input data-k="notes" value="Kein aktiver Stop-Loss; Invalidierung bei 8,48 USD." placeholder="These, Ausstieg, Ereignis ..."></div>
+      <div class="field"><label>Teilziel Basiswert (USD)</label><input data-k="target1" type="number" step=".0001" value="" placeholder="Optional"></div>
+      <div class="field"><label>Kursziel Basiswert (USD)</label><input data-k="target2" type="number" step=".0001" value="" placeholder="Optional"></div>
+      <div class="field"><label>Invalidierung Basiswert (USD)</label><input data-k="invalidation" type="number" step=".0001" value="" readonly></div><div class="field"><label>Notiz / Setup</label><input data-k="notes" value="" placeholder="These, Ausstieg, Ereignis ..."></div>
     </div>
     <div class="metrics">
       <div class="metric"><small>Einstand inkl. Gebühren</small><strong data-calc="invested">—</strong></div>
@@ -282,6 +290,19 @@ document.querySelectorAll("[data-pos]").forEach(card=>{
  calc();
 });
 function setClock(){document.getElementById("clock").textContent=new Intl.DateTimeFormat("de-DE",{dateStyle:"medium",timeStyle:"short"}).format(new Date())}
+function setViewMode(mode){
+ const showcase=mode!=="personal";
+ document.body.classList.toggle("showcase-mode",showcase);
+ document.body.classList.toggle("personal-mode",!showcase);
+ try{localStorage.setItem("tia-view-mode",showcase?"showcase":"personal")}catch(e){}
+ const personalBtn=document.getElementById("viewPersonal"),showcaseBtn=document.getElementById("viewShowcase");
+ if(personalBtn)personalBtn.setAttribute("aria-pressed",String(!showcase));
+ if(showcaseBtn)showcaseBtn.setAttribute("aria-pressed",String(showcase));
+}
+const initialView=new URLSearchParams(location.search).get("view");
+setViewMode(initialView==="personal"?"personal":"showcase");
+document.getElementById("viewPersonal").addEventListener("click",()=>setViewMode("personal"));
+document.getElementById("viewShowcase").addEventListener("click",()=>setViewMode("showcase"));
 document.getElementById("load").addEventListener("click",loadChart);document.getElementById("refresh").addEventListener("click",()=>window.location.reload());setClock();setInterval(setClock,30000);renderWatchlist();loadStrategyInfo();document.getElementById("addWatch").addEventListener("click",addWatchAsset);document.getElementById("watchSymbol").addEventListener("keydown",e=>{if(e.key==="Enter")addWatchAsset()});loadMarketUniverse();
 
 let deferredInstallPrompt=null;const installButton=document.getElementById("installPwa");
