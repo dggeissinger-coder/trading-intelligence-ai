@@ -1,8 +1,8 @@
 {
   "version": "1.1.0",
-  "updated_at": "2026-12-26",
-  "review_status": "Tägliche Strategieprüfung aktiviert",
-  "summary": "Die Strategie wird täglich auf Signalqualität, Fehlalarme, Umsetzung und dokumentierte Trade-Ergebnisse geprüft. Qualitative Filter und Priorisierungen dürfen bei belastbarer Evidenz angepasst und protokolliert werden. Harte Risikogrenzen bleiben gesperrt, bis der Nutzer sie ausdrücklich freigibt. Die Krypto-Rangliste dient ausschließlich der Marktübersicht, nicht als Freigabe für Krypto-Trades.",
+  "updated_at": "2026-12-27",
+  "review_status": "Review abgeschlossen · Strategie unverändert",
+  "summary": "Review vom 2026-12-27: Keine qualitative Strategieänderung, da die dokumentierte Stichprobe aus bestätigten realen Trade-Ergebnissen für belastbare Aussagen zu Trefferquote, Follow-through und CRV zu klein ist. Markt- und Positionsprüfung dokumentiert; harte Risikogrenzen bleiben gesperrt. Krypto-Ranking dient ausschließlich der Marktübersicht, nicht als Freigabe für Krypto-Trades.",
   "watchlist_policy": "Keine feste 10-Asset-Grenze; dynamische Homepage-Watchlist und aktive Suche nach neuen liquiden Aktienkandidaten über 5 USD/EUR.",
   "risk_policy": {
     "standard_capital_per_trade_eur": 2000,
@@ -37,6 +37,10 @@
     "sync_on_confirmed_manual_buy_sell": true
   },
   "change_log": [
+    {
+      "date": "2026-12-27",
+      "change": "Tägliche Qualitätsprüfung: Strategie unverändert (Evidenzbasis zu klein für belastbare Filteranpassung). GOOG/QBTS gegen letzte verfügbare Schlusskurse geprüft; keine Positionsdaten verändert. Krypto-Top-20-Snapshot aktualisiert."
+    },
     {
       "date": "2026-12-26",
       "change": "Marktuniversum auf scrollbare Weltindizes, Rohstoff-Benchmarks und Top-20-Krypto-Market-Cap-Rangliste erweitert."
