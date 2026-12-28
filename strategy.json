@@ -1,8 +1,8 @@
 {
   "version": "1.1.0",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "review_status": "Review abgeschlossen · Strategie unverändert",
-  "summary": "Review vom 2026-12-27: Keine qualitative Strategieänderung, da die dokumentierte Stichprobe aus bestätigten realen Trade-Ergebnissen für belastbare Aussagen zu Trefferquote, Follow-through und CRV zu klein ist. Markt- und Positionsprüfung dokumentiert; harte Risikogrenzen bleiben gesperrt. Krypto-Ranking dient ausschließlich der Marktübersicht, nicht als Freigabe für Krypto-Trades.",
+  "summary": "Review vom 2026-12-28: Keine qualitative Strategieänderung, da weiterhin keine ausreichende Stichprobe manuell bestätigter realer Trade-Ergebnisse für belastbare Filteranpassungen vorliegt. GOOG und QBTS anhand der letzten regulären Schlusskurse und verfügbaren Overnight-Indikationen geprüft; keine Positionsdaten verändert. QBTS bleibt ohne aktiven Stop dokumentiert. Harte Risikogrenzen bleiben gesperrt.",
   "watchlist_policy": "Keine feste 10-Asset-Grenze; dynamische Homepage-Watchlist und aktive Suche nach neuen liquiden Aktienkandidaten über 5 USD/EUR.",
   "risk_policy": {
     "standard_capital_per_trade_eur": 2000,
@@ -37,6 +37,10 @@
     "sync_on_confirmed_manual_buy_sell": true
   },
   "change_log": [
+    {
+      "date": "2026-12-28",
+      "change": "Tägliche Qualitätsprüfung: Strategie unverändert mangels ausreichender bestätigter Trade-Stichprobe. GOOG und QBTS anhand letzter verfügbarer Kurse/Overnight-Indikationen geprüft; keine Positionsdaten geändert. Krypto-Top-20-Snapshot auf 2026-12-28 aktualisiert (CoinGecko-Daten via CoinDesk CC, 06:52 UTC)."
+    },
     {
       "date": "2026-12-27",
       "change": "Tägliche Qualitätsprüfung: Strategie unverändert (Evidenzbasis zu klein für belastbare Filteranpassung). GOOG/QBTS gegen letzte verfügbare Schlusskurse geprüft; keine Positionsdaten verändert. Krypto-Top-20-Snapshot aktualisiert."
