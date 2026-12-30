@@ -1,8 +1,8 @@
 {
   "version": "1.1.0",
-  "updated_at": "2026-12-29",
-  "review_status": "Review abgeschlossen · Strategie unverändert · Risikohinweis QBTS",
-  "summary": "Review vom 2026-12-29: Strategie unverändert, da keine ausreichende Stichprobe neuer manuell bestätigter realer Trade-Ergebnisse für belastbare Filteranpassungen vorliegt. Schlusskurse 2026-12-28: GOOG 285.76 USD (−1.19%, Volumen 13.56 Mio.); QBTS 8.72 USD (−5.01%, Volumen rund 14.16 Mio.). QBTS bleibt ohne aktiven Stop; Tagestief 8.53 USD lag nur 0.05 USD über der dokumentierten Invalidierung 8.48 USD. GOOG-Hauptziel 305.50 USD entspricht vom Einstieg 287.90 USD bei Stop 280.90 USD rund 2.51R, unter Mindest-CRV 3:1. Positionen und harte Risikogrenzen unverändert. Jahresendliquidität und FOMC-Minutes am 2026-12-30 beachten.",
+  "updated_at": "2026-12-30",
+  "review_status": "Review abgeschlossen · Strategie unverändert · GOOG unter Stop · QBTS erholt, Invalidierung weiterhin nahe",
+  "summary": "Review 2026-12-30: letzte reguläre US-Schlusskurse 2026-12-29: GOOG 281.75 USD (-1.40%), Tagesvolumen ca. 13.78 Mio.; QBTS 8.99 USD (+3.10%), Volumen ca. 23.93 Mio. QBTS erholte sich vom Schlusskurs 8.72 USD am 28.12. und schloss über dem Vortag, aber weiter unter Einstieg 9.98 USD; Tagestief 8.73 USD lag 0.25 USD über Invalidierung 8.48 USD. Kein aktiver Stop dokumentiert. GOOG Schlusskurs 281.75 USD liegt unter Stop 280.90 USD? Nein: 0.85 USD darüber; Tagesminimum 280.74 USD unterschritt die Stop-Marke intraday. Ohne bestätigte Ausführung bleibt Position unverändert dokumentiert. GOOG-Ziel 305.50 USD entspricht 2.51R. Keine neuen manuell bestätigten Trade-Abschlüsse; Strategie bleibt 1.1.0. FOMC-Minutes am 30.12. um 14:00 ET; Jahresendliquidität beachten. Krypto-Top-20 aktualisiert nach CoinGecko-Snapshot 07:10 UTC.",
   "watchlist_policy": "Keine feste 10-Asset-Grenze; dynamische Homepage-Watchlist und aktive Suche nach neuen liquiden Aktienkandidaten über 5 USD/EUR.",
   "risk_policy": {
     "standard_capital_per_trade_eur": 2000,
@@ -37,6 +37,10 @@
     "sync_on_confirmed_manual_buy_sell": true
   },
   "change_log": [
+    {
+      "date": "2026-12-30",
+      "change": "Tägliche Qualitätsprüfung: GOOG 29.12. Schlusskurs 281.75 USD; Tagestief 280.74 USD unterschritt die dokumentierte Stop-Marke 280.90 USD intraday. Keine manuelle Bestätigung einer Ausführung, daher keine Positionsänderung behauptet. QBTS erholte sich auf 8.99 USD (+3.10%) bei ca. 23.93 Mio. Volumen, blieb unter Einstieg 9.98 USD; Tagestief 8.73 USD lag 0.25 USD über Invalidierung 8.48 USD, weiterhin kein aktiver Stop. Keine neue bestätigte Trade-Stichprobe; Strategie 1.1.0 unverändert. FOMC-Minutes 30.12. 14:00 ET. Krypto-Top-20 auf CoinGecko-Snapshot 07:10 UTC aktualisiert."
+    },
     {
       "date": "2026-12-29",
       "change": "Tägliche Qualitätsprüfung: Keine Regeländerung mangels neuer verifizierter Trade-Stichprobe. GOOG/QBTS Schlusskurse und Volumen vom 28.12. geprüft; QBTS-Tagestief 8.53 USD nähert sich Invalidierung 8.48 USD, weiterhin kein aktiver Stop. Krypto-Top-20-Snapshot aktualisiert nach CoinGecko-Ranking via CryptoJazz, 2026-12-29 06:45 UTC. Homepage geprüft: Marktlisten werden aus market-universe.json geladen, TradingView-Widget bleibt synchron, Risikogrenzen entsprechen strategy.json."
