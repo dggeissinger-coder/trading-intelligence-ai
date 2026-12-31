@@ -1,6 +1,6 @@
 {
   "crypto_snapshot_date": "2026-12-30",
-  "crypto_snapshot_source": "CoinGecko market data via CoinDesk CC Crypto Market Screener; recorded snapshot 2026-12-30 07:10 UTC; market caps USD, rounded to 0.1B. https://coindesk.cc/index.php/services/market-screener",
+  "crypto_snapshot_source": "CoinGecko market data via CryptoJazz Top 100 market-cap screener; page timestamp 2026-12-30 18:26 UTC; USD market caps rounded as displayed. https://crypto-jazz.com/markets/coins/",
   "indices": [
     {
       "name": "S&P 500",
@@ -165,49 +165,49 @@
       "rank": 1,
       "name": "Bitcoin",
       "symbol": "BTC",
-      "market_cap_b": 977.3,
+      "market_cap_b": 973,
       "tv": "BINANCE:BTCUSDT"
     },
     {
       "rank": 2,
       "name": "Ethereum",
       "symbol": "ETH",
-      "market_cap_b": 191.8,
+      "market_cap_b": 191,
       "tv": "BINANCE:ETHUSDT"
     },
     {
       "rank": 3,
       "name": "Tether",
       "symbol": "USDT",
-      "market_cap_b": 169.2,
+      "market_cap_b": 169,
       "tv": "BINANCE:USDTUSD"
     },
     {
       "rank": 4,
       "name": "USDC",
       "symbol": "USDC",
-      "market_cap_b": 69.1,
+      "market_cap_b": 69,
       "tv": ""
     },
     {
       "rank": 5,
       "name": "BNB",
       "symbol": "BNB",
-      "market_cap_b": 60.2,
+      "market_cap_b": 59.9,
       "tv": "BINANCE:BNBUSDT"
     },
     {
       "rank": 6,
       "name": "XRP",
       "symbol": "XRP",
-      "market_cap_b": 48,
+      "market_cap_b": 47.4,
       "tv": "BINANCE:XRPUSDT"
     },
     {
       "rank": 7,
       "name": "Solana",
       "symbol": "SOL",
-      "market_cap_b": 35.8,
+      "market_cap_b": 35.1,
       "tv": "BINANCE:SOLUSDT"
     },
     {
@@ -228,77 +228,77 @@
       "rank": 10,
       "name": "Zcash",
       "symbol": "ZEC",
-      "market_cap_b": 15.9,
+      "market_cap_b": 16.1,
       "tv": "BINANCE:ZECUSDT"
     },
     {
       "rank": 11,
       "name": "Hyperliquid",
       "symbol": "HYPE",
-      "market_cap_b": 15.4,
+      "market_cap_b": 15.2,
       "tv": ""
     },
     {
       "rank": 12,
       "name": "LEO Token",
       "symbol": "LEO",
-      "market_cap_b": 8.3,
+      "market_cap_b": 8.26,
       "tv": ""
     },
     {
       "rank": 13,
       "name": "USDS",
       "symbol": "USDS",
-      "market_cap_b": 7.8,
+      "market_cap_b": 7.82,
       "tv": ""
     },
     {
       "rank": 14,
       "name": "Monero",
       "symbol": "XMR",
-      "market_cap_b": 7.5,
+      "market_cap_b": 7.24,
       "tv": "KRAKEN:XMRUSD"
     },
     {
       "rank": 15,
       "name": "Dogecoin",
       "symbol": "DOGE",
-      "market_cap_b": 7.3,
+      "market_cap_b": 7.22,
       "tv": "BINANCE:DOGEUSDT"
     },
     {
       "rank": 16,
       "name": "WhiteBIT Coin",
       "symbol": "WBT",
-      "market_cap_b": 5.9,
+      "market_cap_b": 5.85,
       "tv": ""
     },
     {
       "rank": 17,
       "name": "Chainlink",
       "symbol": "LINK",
-      "market_cap_b": 5.8,
+      "market_cap_b": 5.73,
       "tv": "BINANCE:LINKUSDT"
     },
     {
       "rank": 18,
       "name": "Ethena USDe",
       "symbol": "USDE",
-      "market_cap_b": 4.8,
+      "market_cap_b": 4.81,
       "tv": ""
     },
     {
       "rank": 19,
       "name": "Cardano",
       "symbol": "ADA",
-      "market_cap_b": 4.7,
+      "market_cap_b": 4.62,
       "tv": "BINANCE:ADAUSDT"
     },
     {
       "rank": 20,
       "name": "Dai",
       "symbol": "DAI",
-      "market_cap_b": 4.3,
+      "market_cap_b": 4.27,
       "tv": ""
     }
   ]
